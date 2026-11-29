@@ -1,18 +1,10 @@
 # ⌨️ Lệnh & Quyền Hạn — UniTuTien-Path
 
-← [Quay lại Trang chủ Wiki](Home.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
+← [Quay lại Trang chủ Wiki](Home.md) | [Cẩm nang Gameplay](Gameplay-Guide.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
 
-
-## Danh Sách Lệnh
-
-| Lệnh | Bí danh (Aliases) | Cú pháp (Usage) | Quyền yêu cầu | Mô tả |
-| :--- | :--- | :--- | :--- | :--- |
-| `/uap` | `/tienlo`, `/tuluyen`, `/nhiemvu`, `/thanhtuu`, `/unipath` | `/uap [subcommand]` | — | Mở menu Tiên Lộ Tu Hành |
-
-## Danh Sách Quyền Hạn (Permissions)
-
-| Permission Node | Mặc định | Mô tả |
-| :--- | :---: | :--- |
-| `uap.use` | `True` | Sử dụng menu Tiên Lộ Tu Hành |
-| `uap.admin` | `op` | Quản trị Tiên Lộ Tu Hành |
-| `uap.notify.bypass` | `False` | Bỏ qua thông báo định kỳ |
+| Lệnh | Bí danh | Quyền | Mô tả |
+| :--- | :--- | :--- | :--- |
+| `/uap` | `/tienlo`, `/tuluyen`, `/nhiemvu`, `/thanhtuu`, `/unipath` | `uap.use` | Mở Menu Tiên Lộ Tu Hành |
+| `/uap quests [daily\|weekly\|main\|side\|seasonal]` | `/uap nv` | `uap.use` | Mở trực tiếp bảng nhiệm vụ hoặc `claim`/`accept`/`cancel` |
+| `/uap achievements` | `/uap ach`, `/uap thanhtuu` | `uap.use` | Mở Bảng Thành Tựu 21 mốc |
+| `/uap admin <reload\|give\|reset\|npc>` | `/uap reload` | `uap.admin` | Quản trị nhiệm vụ, vật phẩm & gắn NPC Citizens |
